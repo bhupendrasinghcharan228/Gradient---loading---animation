@@ -1,1 +1,2 @@
-# Gradient---loading---animation
+# Gradient---loading---animation 
+A simple CSS gradient loading animation.
